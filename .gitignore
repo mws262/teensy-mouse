@@ -1,0 +1,30 @@
+# Arduino CLI / Teensyduino build outputs
+build/
+*.elf
+*.hex
+*.ehex
+*.eep
+*.lst
+*.sym
+
+# Built Windows helper binary & generated icon (rebuilt via helper/build-helper.ps1)
+helper/*.exe
+helper/*.pdb
+helper/app.ico
+
+# Python / Build123d caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local agent / editor metadata
+.agents/
+.vs/
+.vscode/
+*.suo
+*.user
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
